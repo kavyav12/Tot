@@ -1,0 +1,110 @@
+21:49:51 | ============================================================
+21:49:51 | TREE OF THOUGHTS EXECUTION STARTED
+21:49:51 | ============================================================
+21:49:51 | Main program started
+21:49:51 | Configuration | model=llama-3.3-70b-versatile | k=5 | votes=5 | refine_iters=5
+21:49:53 | LLM initialized: llama-3.3-70b-versatile | temperature=0.7
+21:49:53 | LLM ready
+21:49:53 | Using default task
+21:49:53 | Task loaded successfully
+21:49:53 | TREE OF THOUGHTS STARTED | k=5 | votes=5 | breadth=1
+21:49:53 | ToT root node created
+21:49:53 | STEP 1: Generate 5 candidate plans
+21:49:53 | Generating 5 candidate plans...
+21:49:54 | ✓ Plan 1 generated
+21:49:55 | ✓ Plan 2 generated
+21:49:56 | ✓ Plan 3 generated
+21:49:58 | ✓ Plan 4 generated
+21:49:59 | ✓ Plan 5 generated
+21:49:59 | 5 candidate plans generated successfully.
+21:49:59 | STEP 1: 5 plans generated
+21:49:59 | STEP 1: Voting on plans
+21:49:59 | Voting on 5 plan candidates using 5 votes...
+21:50:00 | Vote 1/5 → Candidate 4
+21:50:02 | Vote 2/5 → Candidate 2
+21:50:04 | Vote 3/5 → Candidate 2
+21:50:06 | Vote 4/5 → Candidate 2
+21:50:07 | Vote 5/5 → Candidate 2
+21:50:07 | Vote tally → {4: 1, 2: 4}
+21:50:07 | Winner → Candidate 2 (4 votes)
+21:50:07 | Pruned → 4 losing plan
+21:50:07 | STEP 1: Winner = Plan 2 | votes=4
+21:50:07 | STEP 1: Pruned 4 losing plans
+21:50:07 | STEP 2: Generate 5 candidate passages
+21:50:07 | Generating 5 candidate passages...
+21:50:09 | ✓ Passage 1 generated
+21:50:11 | ✓ Passage 2 generated
+21:50:13 | ✓ Passage 3 generated
+21:50:15 | ✓ Passage 4 generated
+21:50:20 | ✓ Passage 5 generated
+21:50:20 | 5 candidate passages generated successfully.
+21:50:20 | STEP 2: 5 passages generated
+21:50:20 | STEP 2: Voting on passages
+21:50:20 | Voting on 5 passage candidates using 5 votes...
+21:50:36 | Vote 1/5 → Candidate 1
+21:50:51 | Vote 2/5 → Candidate 1
+21:51:08 | Vote 3/5 → Candidate 1
+21:51:22 | Vote 4/5 → Candidate 1
+21:51:38 | Vote 5/5 → Candidate 1
+21:51:38 | Vote tally → {1: 5}
+21:51:38 | Winner → Candidate 1 (5 votes)
+21:51:38 | Pruned → 4 losing passage
+21:51:38 | STEP 2: Winner = Passage 1 | votes=5
+21:51:38 | STEP 2: Pruned 4 losing passages
+21:51:38 | TREE OF THOUGHTS COMPLETED
+21:51:38 | LINEAR BASELINE STARTED
+21:51:38 | ToT root node created
+21:51:38 | Generating 1 candidate plans...
+21:51:39 | ✓ Plan 1 generated
+21:51:39 | 1 candidate plans generated successfully.
+21:51:39 | Linear baseline: plan generated
+21:51:39 | Generating 1 candidate passages...
+21:51:43 | ✓ Passage 1 generated
+21:51:43 | 1 candidate passages generated successfully.
+21:51:43 | Linear baseline: passage generated
+21:51:43 | LINEAR BASELINE COMPLETED
+21:51:43 | ITERATIVE-REFINE BASELINE STARTED | max_iters=5
+21:51:43 | ToT root node created
+21:51:43 | Generating initial IO passage...
+21:51:46 | ✓ Initial IO passage generated
+21:51:46 | Initial IO passage generated
+21:51:51 | Refinement result → passage refined
+21:51:51 | Refinement 1/5 → passage refined
+21:51:58 | Refinement result → passage refined
+21:51:58 | Refinement 2/5 → passage refined
+21:52:04 | Refinement result → passage refined
+21:52:04 | Refinement 3/5 → passage refined
+21:52:12 | Refinement result → passage refined
+21:52:12 | Refinement 4/5 → passage refined
+21:52:18 | Refinement result → passage refined
+21:52:18 | Refinement 5/5 → passage refined
+21:52:18 | ITERATIVE-REFINE COMPLETED | iterations=5 | stopped_early=False
+21:52:18 | Scoring final passages
+21:52:18 | Scoring passage using 5 evaluations...
+21:52:24 | Score 1/5 → 7/10
+21:52:26 | Score 2/5 → 7/10
+21:52:30 | Score 3/5 → 7/10
+21:52:32 | Score 4/5 → 7/10
+21:52:36 | Score 5/5 → 7/10
+21:52:36 | Coherency scores → [7, 7, 7, 7, 7]
+21:52:36 | Average coherency → 7.00/10
+21:52:36 | Scoring passage using 5 evaluations...
+21:52:39 | Score 1/5 → 7/10
+21:52:42 | Score 2/5 → 7/10
+21:52:44 | Score 3/5 → 7/10
+21:52:47 | Score 4/5 → 7/10
+21:52:50 | Score 5/5 → 7/10
+21:52:50 | Coherency scores → [7, 7, 7, 7, 7]
+21:52:50 | Average coherency → 7.00/10
+21:52:50 | Scoring passage using 5 evaluations...
+21:52:53 | Score 1/5 → 8/10
+21:52:56 | Score 2/5 → 8/10
+21:53:00 | Score 3/5 → 8/10
+21:53:03 | Score 4/5 → 8/10
+21:53:07 | Score 5/5 → 8/10
+21:53:07 | Coherency scores → [8, 8, 8, 8, 8]
+21:53:07 | Average coherency → 8.00/10
+21:53:07 | FINAL SCORES | ToT=7.00 | Linear=7.00 | Refine=8.00
+21:53:07 | Winning plan: Candidate 2
+21:53:07 | Plan vote tally: {4: 1, 2: 4}
+21:53:07 | TREE OF THOUGHTS EXECUTION COMPLETED SUCCESSFULLY
